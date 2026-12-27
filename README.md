@@ -32,7 +32,7 @@ cargo run --release
 
 W, A, S and D work too. No limit keeps one core of the phone busy, so take 120 for a long game.
 
-With [NextBoard](https://github.com/AlirezaParsi/NextBoard) the arrows on its Edit page are the controls. Select chooses and pauses too, from version 1.0.4 on, when "Select is Enter in Termux" is turned on in its settings.
+With <a href="https://github.com/AlirezaParsi/NextBoard"><img src="nextboard.svg" height="20" align="absmiddle" alt=""> NextBoard</a> the arrows on its Edit page are the controls. Select chooses and pauses too, from version 1.0.4 on, when "Select is Enter in Termux" is turned on in its settings.
 
 The best score is kept in `~/.knight`.
 
