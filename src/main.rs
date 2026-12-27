@@ -404,7 +404,7 @@ fn keys(b: &[u8], pasted: &mut bool) -> Vec<Key> {
 // ---- its pages
 
 /// How many pictures a second at most, 0: as many as it can.
-const MOST: [u32; 3] = [0, 120, 60];
+const MOST: [u32; 5] = [60, 120, 144, 185, 0];
 #[derive(Clone, Copy, PartialEq)] enum Page { Title, Run, Pause, Over { new: bool } }
 #[derive(Clone, Copy, PartialEq)] enum Item { Run, GoOn, Again, Fps, Quit }
 impl Page {

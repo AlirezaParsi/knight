@@ -27,10 +27,10 @@ cargo run --release
 | Home, End | all the way back or forward | |
 | Enter, p | pause | choose, go on |
 | Backspace, Esc | pause | back to the title |
-| f | pictures a second: no limit, 120, 60 | the same |
+| f | pictures a second: 60, 120, 144, 185, no limit | the same |
 | q | quit | quit |
 
-W, A, S and D work too. No limit keeps one core of the phone busy, so take 120 for a long game.
+W, A, S and D work too. What your screen can show looks best, so 120 on a 120 Hz screen. No limit keeps one core of the phone busy and looks no smoother.
 
 With <a href="https://github.com/AlirezaParsi/NextBoard"><img src="nextboard.svg" height="20" align="absmiddle" alt=""> NextBoard</a> the arrows on its Edit page are the controls. Select chooses and pauses too, from version 1.0.4 on, when "Select is Enter in Termux" is turned on in its settings.
 
